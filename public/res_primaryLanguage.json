@@ -15,7 +15,7 @@
         {
             "title": "Personal Budgeting App(WIP)",
             "startDate": "2026",
-            "description": "A personal finance app, coming soon to the Google Play Store. And later to the Apple App Store. This app is intended to help users manage their finances and keep track of their spending habits.",
+            "description": "A personal finance app, coming soon to the Google Play Store and later to the Apple App Store. This app is intended to help users manage their finances and keep track of their spending habits.",
             "images": [
                 "images/portfolio/budget-app/dashboard_screen.png"
             ],
@@ -51,7 +51,7 @@
         {
             "title": "Project: Sanctuary V2(WIP)",
             "startDate": "2018",
-            "description": "A Personal project intended to act as a catalog of different species of animals on earth. UPDATED(2026) This is an updated of the project still build in Flutter, but with an updated UI",
+            "description": "A Personal project intended to act as a catalog of different species of animals on earth. UPDATED(2026) This is an updated version of the project still built in Flutter, but with an updated UI",
             "images": [
                 "images/portfolio/sanctuary/sanctuary.png"
             ],
@@ -71,7 +71,7 @@
         {
             "title": "Game Night Platform",
             "startDate": "2026",
-            "description": "A Personal project built to use on my own Game Nights with friends. It behaves as a Jeopardy like game because we found existing platforms didn't quite work how we wanted.",
+            "description": "A Personal project built to use on my own Game Nights with friends. It is essentially an implementation of the game show, Jeopardy. It allows us to liven up our game nights.",
             "images": [
                 "images/portfolio/game-night/start_screen.png"
             ],

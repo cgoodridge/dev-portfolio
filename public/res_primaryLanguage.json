@@ -75,6 +75,7 @@
             "images": [
                 "images/portfolio/game-night/start_screen.png"
             ],
+            "url_demo": "https://gameshow.cgoodridge.com",
             "technologies": [
                 {
                     "class": "devicon-firebase-plain",
